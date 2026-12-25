@@ -1,0 +1,22 @@
+h1 {
+    color: rgba(169, 147, 4, 0.825);
+}
+h2 {
+    color: rgb(32, 102, 32);
+}
+body {
+    background: lightskyblue;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+nav a {
+    display: inline-block;
+    background:lightcoral;
+    color: antiquewhite;
+    padding: 10px 16px;
+    margin: 4px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+nav a:hover {
+    background: lightsalmon;
+}
