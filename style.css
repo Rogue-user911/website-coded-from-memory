@@ -27,3 +27,23 @@ nav a {
 nav a:hover {
     background: lightsalmon;
 }
+.suprise {
+    display: block;
+    margin: 100vh auto 20px;
+}
+table{
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+th, td {
+    border: 2px solid black;
+    padding: 8px 16px;
+}
+ th {
+background:gold;
+ }
+ #tune {
+    position: fixed;
+    bottom: 10px;
+    left: 10px;
+ }

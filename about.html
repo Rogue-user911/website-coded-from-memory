@@ -21,5 +21,13 @@
 
 </ul>
 <a href="index.html">home</a>
+<audio id="tune" src="anthem.mp4" controls></audio>
+        
+        <script>
+            const tune = document.getElementById ("tune");
+            document.addEventListener("click", function (event) {
+                if (event.target !== tune) tune.play();
+            }, {once: true});
+        </script>
 </body>
 </html>

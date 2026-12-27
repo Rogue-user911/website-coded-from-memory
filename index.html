@@ -5,11 +5,31 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>my first website coded from memory</title>
         <link rel="stylesheet" href="style.css">
+        <link rel="icon" href="Australian flag.jpg">
     </head>
     <body>
         <h1>Howyegahn!</h1>
         <p>My website coded from memory documenting the land down under</p>
         <img src="Australian flag.jpg" alt="The Australian Flag" width="300">
+        <h3>Intro to Aussie Slang</h3>
+        <table>
+            <tr>
+                <th>Slang</th>
+                <th>Meaning</th>
+            </tr>
+            <tr>
+                <td>Chucking a Sickie</td>
+                <td>Faking being sick</td>
+            </tr>
+            <td>Fair Dinkum</td>
+            <td>True</td>
+        </tr>
+                <td>Chockers</td>
+                <td>Busy, full of people</td>
+            </tr>
+        </table>
+        
+        
         <h2>Straya's "national dishes"</h2>
         <ul>
             <li>The MEAT PIE</li>
@@ -22,6 +42,17 @@
         <nav>
        <a href="about.html">The outdoors country - Australia</a>
        <a href="extra-reasoning.html">Extra Reasoning</a>
+       <a href="quiz.html">Quokka Clicker</a>
+       
         </nav>
+        <img class="suprise" src="suprise.png" alt="Perry the Platypus" width="150">
+        <audio id="tune" src="anthem.mp4" controls></audio>
+        
+        <script>
+            const tune = document.getElementById ("tune");
+            document.addEventListener("click", function (event) {
+                if (event.target !== tune) tune.play();
+            }, {once: true});
+        </script>
     </body>
 </html>

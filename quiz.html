@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Quokka Clicker</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+<main>
+    <h1>Quokka Clicker</h1>
+    <h2>Snacks: <span id="score">0</span></h2>
+   <img src="Quokka clicker.png" alt="Click the Quokka" width="200" onclick="feed()">
+
+<p><button onclick="upgrade()">Bigger snacks (costs 20)</button></p>
+<p><button onclick="hire()">Hire a helper (costs 200)</button></p>
+<p><button onclick="mega()">Mega snacks (costs 10000)</button></p>
+<p>Per click: <span id="power">1</span> | Helpers: <span id= "helpers">0</span>span></span></p>
+
+<a href ="index.html">Home</a>
+
+<script>
+    let score = 0;
+    let power = 1;
+    let helpers = 0;
+    
+    function feed(){
+        score = score + power;
+        show();
+    }
+
+    function upgrade(){
+        if (score >= 20){
+            score = score - 20;
+            power = power +1;
+            show();
+
+        }
+    }
+    function hire(){
+        if (score >= 200){
+            score = score - 200;
+            helpers = helpers + 1;
+            show();
+        }
+    }
+
+    function mega(){
+        if (score >= 10000){
+            score = score - 10000;
+            power = power + 100;
+            show();
+        }
+    }
+
+
+
+    function show(){
+        document.getElementById("score").textContent = score;
+        document.getElementById("power").textContent = power;
+        document.getElementById("helpers").textContent = helpers;
+    }
+    setInterval(function(){
+        score = score + helpers * power;
+        show();
+    },1000);
+</script>
+</main>
+
+</body>
+
+
+
+
+
+</html>
