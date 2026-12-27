@@ -47,3 +47,8 @@ background:gold;
     bottom: 10px;
     left: 10px;
  }
+ #tune {
+    position: fixed;
+    bottom: 10px;
+    left: 10px;
+}
