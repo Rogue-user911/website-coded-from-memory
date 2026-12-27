@@ -52,3 +52,22 @@ background:gold;
     bottom: 10px;
     left: 10px;
 }
+button {
+    background: lightcoral;
+    colour: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    width: 100%;
+    max-width: 320px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 4px 0 #003300;
+}
+button:hover {
+    background: lightsalmon;
+}
+button:active {
+    transform: translateY(4px);
+    box-shadow: none;
+}
